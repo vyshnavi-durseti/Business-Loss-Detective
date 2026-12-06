@@ -1,6 +1,10 @@
 # Business Loss Detective 🔍
 
 A business analytics project that analyzes order data to find products with unusual cancellation patterns and estimate the sales value tied to them, so a business knows what to investigate first.
+## Dashboard Preview
+<img width="1920" height="1080" alt="Screenshot 2026-12-06 195132" src="https://github.com/user-attachments/assets/6cd6d198-be8d-4184-b257-7f5da9cae347" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-06 195203" src="https://github.com/user-attachments/assets/c45d15b3-b115-4965-9f1c-165bf29e8280" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-06 195225" src="https://github.com/user-attachments/assets/103362fc-d768-4de5-8f0c-0b9ab434718c" />
 
 ## Problem Statement
 A business can have cancelled orders and low-profit products without knowing which one to look at first. This project uses transaction data to highlight unusual cancellation patterns and back each finding with evidence.
